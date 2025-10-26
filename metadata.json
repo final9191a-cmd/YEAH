@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Touch 2 Everything - Web Edition",
+  "description": "A gesture- and face-aware camera web app that merges real-time hand gesture recognition and age group estimation into a modern, aesthetic, and emotionally engaging interface with glassmorphic floating cards.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
